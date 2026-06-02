@@ -1,0 +1,24 @@
+<!DOCTYPE html><style>body{margin:0;font-family:Inter,Segoe UI,sans-serif;background:#f4f7fb}.container{display:flex;min-height:100vh}.sidebar{width:230px;background:linear-gradient(180deg,#0f172a,#1e293b);color:#fff;padding:25px 20px;display:flex;flex-direction:column}.sidebar h2{margin:0 0 25px;font-size:22px;font-weight:700}.sidebar nav{display:flex;flex-direction:column;gap:10px}.sidebar a{color:#94a3b8;text-decoration:none;padding:10px 12px;border-radius:8px;transition:.25s}.sidebar a:hover{background:#ffffff14}
+</style><div class="container"> <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon"> <aside class="sidebar"> <h2>Manual</h2>  <nav> <a href="/">Inicio</a> <a href="/instalacion">Instalación</a> <a href="/layout">Layout</a> <a href="/componentes">Componentes</a> <a href="/paginas">Páginas</a> <a href="/estilos">Estilos</a> <a href="/despliegue">Despliegue</a> </nav> </aside> <main class="content">  <h1>instalacion</h1> <p>
+Para instalar el proyecto, es necesario tener Node.js y npm instalados en el sistema. Estas son herramientas esenciales para gestionar las dependencias y ejecutar el servidor de desarrollo.
+</p> <h2>Requisitos previos</h2> <ul> <li>Sistema operativo Linux</li> <li>Terminal (bash)</li> <li>Editor de código como Visual Studio Code</li> </ul> <h2>Que es Node.js?</h2> <p>
+Node.js es un entorno de ejecución que permite ejecutar JavaScript fuera del navegador.
+    En este proyecto se utiliza para instalar dependencias, ejecutar el servidor de desarrollo y construir el sitio web.
+</p> <h2>Que es npm?</h2> <p>
+npm (Node Package Manager) es el gestor de paquetes que permite instalar librerias y herramientas necesarias para el proyecto.
+</p> <h2>Pasos de instalación</h2> <ol> <li>
+Verificar si Node.js está instalado:
+<pre><code>node -v</code></pre> </li> <li>
+Instalar Node.js en caso de no tenerlo:
+<pre><code>sudo apt update
+sudo apt install nodejs npm</code></pre> </li> <li>
+Crear un proyecto Astro:
+<pre><code>npm create astro@latest</code></pre> </li> <li>
+Instalar dependencias:
+<pre><code>npm install</code></pre> </li> <li>
+Ejecutar el servidor de desarrollo:
+<pre><code>npm run dev</code></pre> </li> </ol> <h2>Que hace cada comando?</h2> <ul> <li><strong>node -v:</strong> muestra la versión de Node instalada</li> <li><strong>npm install:</strong> instala las dependencias del proyecto</li> <li><strong>npm run dev:</strong> ejecuta el servidor local</li> </ul> <h2>Resultado</h2> <p>
+Al ejecutar el servidor, el proyecto se puede visualizar en el navegador en la dirección:
+</p> <pre><code>http://localhost:4321</code></pre> <p>
+Esto permite ver los cambios en tiempo real durante el desarrollo.
+</p>  </main> </div>

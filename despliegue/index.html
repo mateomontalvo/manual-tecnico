@@ -1,0 +1,26 @@
+<!DOCTYPE html><style>body{margin:0;font-family:Inter,Segoe UI,sans-serif;background:#f4f7fb}.container{display:flex;min-height:100vh}.sidebar{width:230px;background:linear-gradient(180deg,#0f172a,#1e293b);color:#fff;padding:25px 20px;display:flex;flex-direction:column}.sidebar h2{margin:0 0 25px;font-size:22px;font-weight:700}.sidebar nav{display:flex;flex-direction:column;gap:10px}.sidebar a{color:#94a3b8;text-decoration:none;padding:10px 12px;border-radius:8px;transition:.25s}.sidebar a:hover{background:#ffffff14}
+</style><div class="container"> <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon"> <aside class="sidebar"> <h2>Manual</h2>  <nav> <a href="/">Inicio</a> <a href="/instalacion">Instalación</a> <a href="/layout">Layout</a> <a href="/componentes">Componentes</a> <a href="/paginas">Páginas</a> <a href="/estilos">Estilos</a> <a href="/despliegue">Despliegue</a> </nav> </aside> <main class="content">  <h1>Despliegue del proyecto</h1> <p>
+En esta sección se explica cómo se realizó el despliegue del proyecto usando GitHub Pages.
+</p> <h2>1. Configuración en package.json</h2> <p>
+Se agregaron scripts personalizados para ejecutar y desplegar el proyecto:
+</p>
+*/"scripts": 
+    "start": "astro dev",
+    "build": "astro build",
+    "deploy": "astro build && astro deploy"*\
+<p>
+El comando <strong>deploy</strong> permite construir y publicar el sitio automáticamente.
+</p> <h2>2. Configuración en astro.config.mjs</h2> <p>
+Se definieron la URL del sitio y la base del repositorio:
+</p>
+/*site: "https://tu-usuario.github.io",
+  base: "/nombre-del-repositorio"
+});*/
+<ul> <li><strong>site:</strong> URL del usuario en GitHub</li> <li><strong>base:</strong> nombre del repositorio</li> </ul> <h2>3. Despliegue desde la terminal</h2> <p>
+Para publicar el proyecto se ejecutó el siguiente comando:
+</p> <p>npm run deploy</p> <p>
+Este comando construye el proyecto y lo sube a GitHub Pages.
+</p> <h2>4. Resultado final</h2> <p>
+El sitio queda disponible en:
+</p> <p>
+https://tu-usuario.github.io/nombre-del-repositorio</p> </main> </div>

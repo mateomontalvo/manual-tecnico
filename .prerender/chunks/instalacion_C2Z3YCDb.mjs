@@ -1,5 +1,11 @@
-<!DOCTYPE html><style>body{margin:0;font-family:Inter,Segoe UI,sans-serif;background:#f4f7fb}.container{display:flex;min-height:100vh}.sidebar{width:230px;background:linear-gradient(180deg,#0f172a,#1e293b);color:#fff;padding:25px 20px;display:flex;flex-direction:column}.sidebar h2{margin:0 0 25px;font-size:22px;font-weight:700}.sidebar nav{display:flex;flex-direction:column;gap:10px}.sidebar a{color:#94a3b8;text-decoration:none;padding:10px 12px;border-radius:8px;transition:.25s}.sidebar a:hover{background:#ffffff14}
-</style><div class="container"> <aside class="sidebar"> <h2>Manual</h2> <nav> <a href="/">Inicio</a> <a href="/instalacion">Instalación</a> <a href="/layout">Layout</a> <a href="/componentes">Componentes</a> <a href="/paginas">Páginas</a> <a href="/estilos">Estilos</a> </nav> </aside> <main class="content">  <h1>instalacion</h1> <p>
+import { c as createComponent, $ as $$DocsLayout } from './DocsLayout_DnUjLHml.mjs';
+import 'piccolore';
+import { r as renderComponent, a as renderTemplate, m as maybeRenderHead } from './prerender_ChOVxjoQ.mjs';
+
+const $$Instalacion = createComponent(($$result, $$props, $$slots) => {
+  const Astro2 = $$result.createAstro($$props, $$slots);
+  Astro2.self = $$Instalacion;
+  return renderTemplate`${renderComponent($$result, "DocsLayout", $$DocsLayout, {}, { "default": ($$result2) => renderTemplate` ${maybeRenderHead()}<h1>instalacion</h1> <p>
 Para instalar el proyecto, es necesario tener Node.js y npm instalados en el sistema. Estas son herramientas esenciales para gestionar las dependencias y ejecutar el servidor de desarrollo.
 </p> <h2>Requisitos previos</h2> <ul> <li>Sistema operativo Linux</li> <li>Terminal (bash)</li> <li>Editor de código como Visual Studio Code</li> </ul> <h2>Que es Node.js?</h2> <p>
 Node.js es un entorno de ejecución que permite ejecutar JavaScript fuera del navegador.
@@ -21,4 +27,19 @@ Ejecutar el servidor de desarrollo:
 Al ejecutar el servidor, el proyecto se puede visualizar en el navegador en la dirección:
 </p> <pre><code>http://localhost:4321</code></pre> <p>
 Esto permite ver los cambios en tiempo real durante el desarrollo.
-</p>  </main> </div>
+</p> ` })}`;
+}, "/home/dso/Documentos/manual-web/proyecto-manual/src/pages/instalacion.astro", void 0);
+
+const $$file = "/home/dso/Documentos/manual-web/proyecto-manual/src/pages/instalacion.astro";
+const $$url = "/manual-tecnico/instalacion";
+
+const _page = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProperty({
+  __proto__: null,
+  default: $$Instalacion,
+  file: $$file,
+  url: $$url
+}, Symbol.toStringTag, { value: 'Module' }));
+
+const page = () => _page;
+
+export { page };
